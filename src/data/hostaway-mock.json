@@ -1,0 +1,88 @@
+[
+  {
+    "id": 7453,
+    "type": "host-to-guest",
+    "status": "published",
+    "rating": null,
+    "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 10 },
+      { "category": "communication", "rating": 10 },
+      { "category": "respect_house_rules", "rating": 10 }
+    ],
+    "submittedAt": "2020-08-21 22:45:14",
+    "guestName": "Shane Finkelstein",
+    "listingId": 1001,
+    "listingName": "2B N1 A - 29 Shoreditch Heights",
+    "channel": "airbnb"
+  },
+  {
+    "id": 7454,
+    "type": "guest-to-host",
+    "status": "published",
+    "rating": 9,
+    "publicReview": "Great location and spotless flat. Keys were easy to collect.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 9 },
+      { "category": "communication", "rating": 8 },
+      { "category": "check_in", "rating": 10 },
+      { "category": "location", "rating": 9 }
+    ],
+    "submittedAt": "2021-03-05 11:12:00",
+    "guestName": "Ana Silva",
+    "listingId": 1001,
+    "listingName": "2B N1 A - 29 Shoreditch Heights",
+    "channel": "booking"
+  },
+  {
+    "id": 8101,
+    "type": "guest-to-host",
+    "status": "published",
+    "rating": 10,
+    "publicReview": "Stylish studio with everything we needed. Bit of street noise at night.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 10 },
+      { "category": "value", "rating": 8 },
+      { "category": "location", "rating": 9 }
+    ],
+    "submittedAt": "2022-07-19 18:20:30",
+    "guestName": "Marco Rossi",
+    "listingId": 2002,
+    "listingName": "Studio - Soho Central",
+    "channel": "airbnb"
+  },
+  {
+    "id": 8102,
+    "type": "guest-to-host",
+    "status": "published",
+    "rating": 8,
+    "publicReview": "Nice stay but WiFi was inconsistent one evening.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 8 },
+      { "category": "communication", "rating": 9 },
+      { "category": "amenities", "rating": 7 }
+    ],
+    "submittedAt": "2023-01-10 09:00:00",
+    "guestName": "Lisa Chen",
+    "listingId": 2002,
+    "listingName": "Studio - Soho Central",
+    "channel": "direct"
+  },
+  {
+    "id": 9001,
+    "type": "guest-to-host",
+    "status": "published",
+    "rating": 7,
+    "publicReview": "Good value but a bit small for four people.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 7 },
+      { "category": "value", "rating": 7 },
+      { "category": "comfort", "rating": 6 }
+    ],
+    "submittedAt": "2024-04-02 14:45:00",
+    "guestName": "David Miller",
+    "listingId": 3003,
+    "listingName": "2BR Apartment - Camden Market View",
+    "channel": "airbnb"
+  }
+] 
